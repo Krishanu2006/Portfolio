@@ -428,77 +428,271 @@
     });
 </script>
 
-    <!-- About Section -->
-    <section id="about" class="py-24 relative">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
-                <div class="gsap-fade-right">
-                    <h2 class="text-3xl md:text-4xl font-bold mb-6"><span class="text-indigo-500">01.</span> About Me</h2>
-                    <div class="space-y-4 text-gray-300 text-lg leading-relaxed">
-                        <p>
-                            Hello! I'm Krishanu, a Computer Science student from Kolkata currently pursuing my 
-                            <span class="text-indigo-400 font-semibold">B.Tech in CSE at the Institute of Engineering & Management</span> 
-                            with a CGPA of <span class="text-indigo-400 font-semibold">9.67</span>.
-                        </p>
+    
+<!-- ABOUT SECTION -->
+<section id="about" class="relative py-24 px-6 lg:px-16 bg-[#080b14] text-white overflow-hidden">
 
-                        <p>
-                          I enjoy building scalable full-stack applications and financial analytics tools. 
-                          My primary stack includes <span class="text-indigo-400">ReactJS, FastAPI, Python, and SQL</span>.
-                        </p>
+    <!-- Background Effects -->
+    <div class="absolute top-20 right-0 w-80 h-80 bg-blue-600/10 rounded-full blur-[120px] pointer-events-none"></div>
+    <div class="absolute bottom-10 left-0 w-72 h-72 bg-purple-600/10 rounded-full blur-[120px] pointer-events-none"></div>
 
-                        <p>
-                          Recently I built <span class="text-indigo-400 font-semibold">MachFinance</span>, 
-                          a market analytics platform that processes minute- and second-level NIFTY 50 data 
-                          and applies indicators like SMA, EMA, RSI, MACD, and Bollinger Bands to support 
-                          quantitative market research.
-                        </p>
-                    </div>
+    <div class="relative z-10 max-w-7xl mx-auto">
 
-                    <div class="mt-8 grid grid-cols-2 gap-4">
-                        <div class="glass p-4 rounded-lg text-center">
-                            <div class="text-3xl font-bold text-white mb-1">9.67</div>
-                            <div class="text-sm text-gray-400">Current CGPA</div>
-                        </div>
-                        <div class="glass p-4 rounded-lg text-center">
-                            <div class="text-3xl font-bold text-white mb-1">200+</div>
-                            <div class="text-sm text-gray-400">LeetCode Problems</div>
-                        </div>
-                    </div>
-                </div>
+        <!-- Section Heading -->
+        <div class="mb-16">
+            <p class="text-blue-400 text-sm font-semibold tracking-[0.3em] uppercase mb-3">
+                Get to Know Me
+            </p>
 
-                <div class="relative gsap-fade-left">
-                    <div class="absolute -inset-4 bg-gradient-to-r from-indigo-500 to-pink-500 rounded-xl opacity-30 blur-lg"></div>
-                    <div class="relative glass p-8 rounded-xl border border-white/10">
-                        <h3 class="text-xl font-bold mb-6 text-white border-b border-white/10 pb-2">Education & Certs</h3>
+            <h2 class="text-4xl sm:text-5xl font-bold">
+                About <span class="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">Me.</span>
+            </h2>
 
-                        <div class="space-y-6">
-                            <div class="flex gap-4">
-                                <div class="flex-shrink-0 w-12 h-12 rounded-full bg-indigo-900/50 flex items-center justify-center text-indigo-400">
-                                    <i class="fas fa-graduation-cap"></i>
-                                </div>
-                                <div>
-                                    <h4 class="font-bold text-white">B.Tech in Computer Science & Engineering</h4>
-                                    <p class="text-sm text-gray-400">Institute of Engineering and Management, Kolkata</p>
-                                    <p class="text-xs text-indigo-400 mt-1">2024 - 2028 • CGPA: 9.67/10</p>
-                                </div>
-                            </div>
-
-                            <div class="border-t border-white/10 pt-6">
-                                <h4 class="font-bold text-white mb-3">Certifications</h4>
-                                <ul class="space-y-2 text-sm text-gray-300">
-                                    <li class="flex items-center gap-2"><i class="fas fa-check-circle text-green-400 text-xs"></i>  The Joy of Computing Using Python — NPTEL (IIT Madras) (Elite + Silver)</li>
-                                    <li class="flex items-center gap-2"><i class="fas fa-check-circle text-green-400 text-xs"></i> Data Structures and Algorithms Using Java — NPTEL (IIT Kharagpur)</li>
-                                    <li class="flex items-center gap-2"><i class="fas fa-check-circle text-green-400 text-xs"></i> Microsoft AI and ML Engineering — Microsoft </li>
-                                    <li class="flex items-center gap-2"><i class="fas fa-check-circle text-green-400 text-xs"></i> Google AI Essentials — Google</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+            <div class="mt-5 w-20 h-1 bg-gradient-to-r from-blue-500 to-cyan-400 rounded-full"></div>
         </div>
-    </section>
 
+        <!-- Main Content -->
+        <div class="grid grid-cols-1 lg:grid-cols-5 gap-12 lg:gap-16 items-start">
+
+            <!-- LEFT: INTRODUCTION -->
+            <div class="lg:col-span-3 space-y-7">
+
+                <h3 class="text-2xl sm:text-3xl font-semibold leading-snug">
+                    Turning Ideas Into
+                    <span class="text-blue-400">Real-World Solutions</span>
+                    Through Code.
+                </h3>
+
+                <div class="space-y-5 text-gray-400 text-base leading-8">
+
+                    <p>
+                        I'm a third-year Computer Science and Engineering student
+                        at <span class="text-white font-medium">Institute of Engineering
+                        & Management (IEM), Kolkata</span>, with a strong interest in
+                        software engineering, full-stack development, and artificial
+                        intelligence.
+                    </p>
+
+                    <p>
+                        I enjoy taking ideas from concept to implementation —
+                        designing user-friendly interfaces, developing robust backend
+                        systems, managing databases, and building applications that
+                        solve practical problems. My technical foundation includes
+                        <span class="text-blue-300">Python, Java, JavaScript,
+                        React.js, Node.js, FastAPI, and database technologies.</span>
+                    </p>
+
+                    <p>
+                        During my <span class="text-white font-medium">
+                        Vicharanshala Summer Internship at IIT Ropar</span>,
+                        I collaborated on open-source educational projects.
+                        One of my contributions was developing
+                        <span class="text-cyan-300 font-medium">
+                        "Akbar and Birbal's Royal Tax Registry"</span>, an
+                        interactive Python learning module for PyBe using
+                        HTML, CSS, and JavaScript.
+                    </p>
+
+                    <p>
+                        Beyond development, I actively explore
+                        <span class="text-purple-300">Machine Learning,
+                        Deep Learning, and Generative AI</span>.
+                        My long-term goal is to become an AI Engineer and build
+                        intelligent, end-to-end products by combining strong
+                        software engineering principles with modern AI technologies.
+                    </p>
+
+                    <p>
+                        I'm a self-driven learner who believes in learning by building,
+                        collaborating with others, approaching challenges analytically,
+                        and continuously improving through practical experience.
+                    </p>
+
+                </div>
+
+                <!-- Academic Information -->
+                <div class="pt-5 border-t border-white/10">
+
+                    <div class="flex items-start gap-4">
+
+                        <div class="w-12 h-12 shrink-0 rounded-xl bg-blue-500/10 border border-blue-400/20 flex items-center justify-center text-blue-400">
+                            <i class="fas fa-graduation-cap text-xl"></i>
+                        </div>
+
+                        <div>
+                            <h4 class="text-white font-semibold text-lg">
+                                Education
+                            </h4>
+
+                            <p class="text-gray-300 mt-1">
+                                B.Tech in Computer Science & Engineering
+                            </p>
+
+                            <p class="text-gray-500 text-sm mt-1">
+                                Institute of Engineering & Management, Kolkata
+                            </p>
+
+                            <p class="text-gray-500 text-sm mt-1">
+                                2024 – 2028
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT: HIGHLIGHTS -->
+            <div class="lg:col-span-2 space-y-5">
+
+                <!-- Profile Card -->
+                <div class="relative p-7 rounded-2xl border border-white/10 bg-gradient-to-br from-[#111827] to-[#0c1220] overflow-hidden group hover:border-blue-400/30 transition duration-300">
+
+                    <div class="absolute -top-16 -right-16 w-40 h-40 bg-blue-500/10 rounded-full blur-3xl"></div>
+
+                    <div class="relative">
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="text-gray-400 text-sm font-medium uppercase tracking-widest">
+                                Academic Profile
+                            </span>
+
+                            <i class="fas fa-award text-2xl text-blue-400"></i>
+                        </div>
+
+                        <div class="flex items-end gap-3">
+                            <h3 class="text-5xl font-extrabold text-white">
+                                9.58
+                            </h3>
+                            <span class="text-gray-400 text-lg mb-1">/ 10 CGPA</span>
+                        </div>
+
+                        <p class="text-gray-400 text-sm mt-3">
+                            B.Tech Computer Science & Engineering
+                        </p>
+
+                        <div class="mt-6 h-1.5 rounded-full bg-white/10 overflow-hidden">
+                            <div class="h-full w-[95.8%] rounded-full bg-gradient-to-r from-blue-500 to-cyan-400"></div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Stats Grid -->
+                <div class="grid grid-cols-2 gap-4">
+
+                    <!-- LeetCode -->
+                    <div class="p-5 rounded-2xl border border-white/10 bg-white/[0.03] hover:bg-blue-500/[0.06] hover:border-blue-400/30 transition duration-300 group">
+
+                        <div class="w-10 h-10 rounded-xl bg-yellow-400/10 flex items-center justify-center text-yellow-400 mb-4">
+                            <i class="fas fa-code text-lg"></i>
+                        </div>
+
+                        <h3 class="text-3xl font-bold text-white group-hover:text-yellow-400 transition">
+                            320+
+                        </h3>
+
+                        <p class="text-gray-400 text-sm mt-1">
+                            LeetCode Problems
+                        </p>
+
+                    </div>
+
+                    <!-- Projects -->
+                    <div class="p-5 rounded-2xl border border-white/10 bg-white/[0.03] hover:bg-purple-500/[0.06] hover:border-purple-400/30 transition duration-300 group">
+
+                        <div class="w-10 h-10 rounded-xl bg-purple-400/10 flex items-center justify-center text-purple-400 mb-4">
+                            <i class="fas fa-laptop-code text-lg"></i>
+                        </div>
+
+                        <h3 class="text-3xl font-bold text-white group-hover:text-purple-400 transition">
+                            3+
+                        </h3>
+
+                        <p class="text-gray-400 text-sm mt-1">
+                            Major Projects
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Internship Highlight -->
+                <div class="p-6 rounded-2xl border border-white/10 bg-white/[0.03] hover:border-cyan-400/30 transition duration-300">
+
+                    <div class="flex items-center gap-4">
+
+                        <div class="w-12 h-12 shrink-0 rounded-xl bg-cyan-400/10 border border-cyan-400/20 flex items-center justify-center text-cyan-400">
+                            <i class="fas fa-university text-xl"></i>
+                        </div>
+
+                        <div>
+                            <p class="text-gray-500 text-xs uppercase tracking-widest">
+                                Internship Experience
+                            </p>
+
+                            <h4 class="text-white font-semibold text-lg mt-1">
+                                IIT Ropar
+                            </h4>
+
+                            <p class="text-gray-400 text-sm">
+                                Vicharanshala Summer Internship
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Core Interests -->
+                <div class="p-6 rounded-2xl border border-white/10 bg-white/[0.03]">
+
+                    <h4 class="text-white font-semibold mb-4">
+                        Areas of Interest
+                    </h4>
+
+                    <div class="flex flex-wrap gap-2">
+
+                        <span class="px-3 py-2 text-xs rounded-lg bg-blue-500/10 border border-blue-400/20 text-blue-300">
+                            Software Engineering
+                        </span>
+
+                        <span class="px-3 py-2 text-xs rounded-lg bg-cyan-500/10 border border-cyan-400/20 text-cyan-300">
+                            Full-Stack Development
+                        </span>
+
+                        <span class="px-3 py-2 text-xs rounded-lg bg-purple-500/10 border border-purple-400/20 text-purple-300">
+                            Machine Learning
+                        </span>
+
+                        <span class="px-3 py-2 text-xs rounded-lg bg-pink-500/10 border border-pink-400/20 text-pink-300">
+                            Deep Learning
+                        </span>
+
+                        <span class="px-3 py-2 text-xs rounded-lg bg-emerald-500/10 border border-emerald-400/20 text-emerald-300">
+                            Generative AI
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Bottom Quote -->
+        <div class="mt-16 pt-8 border-t border-white/10 text-center">
+
+            <p class="text-gray-400 text-lg italic">
+                "Learn continuously. Build meaningfully. Solve intelligently."
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
     <!-- Experience Section -->
     <section id="experience" class="py-24 bg-darker/50">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
