@@ -967,43 +967,573 @@
 
 </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="py-24">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-end mb-12">
-                <h2 class="text-3xl md:text-4xl font-bold"><span class="text-indigo-500">03.</span> Featured Projects</h2>
-                <a href="https://github.com/Krishanu2006" target="_blank" class="hidden md:block text-indigo-400 hover:text-white transition-colors font-mono text-sm">View Github <i class="fas fa-arrow-right ml-1"></i></a>
+    
+<section id="projects" class="py-24 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Section Header -->
+        <div class="flex justify-between items-end mb-12">
+            <div>
+                <p class="text-indigo-400 font-mono text-sm mb-3">
+                    WHAT I'VE BUILT
+                </p>
+                <h2 class="text-3xl md:text-4xl font-bold">
+                    <span class="text-indigo-500">03.</span> Featured Projects
+                </h2>
+                <p class="text-gray-400 mt-3 max-w-xl">
+                    A collection of projects showcasing my approach to
+                    software engineering, problem-solving, and building
+                    practical applications.
+                </p>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <a href="https://github.com/Krishanu2006"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="hidden md:inline-flex items-center gap-2
+                      text-indigo-400 hover:text-white
+                      transition-colors font-mono text-sm">
+                View GitHub
+                <i class="fas fa-arrow-up-right-from-square"></i>
+            </a>
+        </div>
 
-                <!-- Project 1: MachFinance -->
-                <div class="project-card group relative rounded-xl overflow-hidden cursor-pointer" onclick="window.open('http://3.107.198.42:3000/', '_blank')">
-                    <div class="absolute inset-0 bg-gradient-to-b from-transparent to-darker z-10"></div>
-                    <img src="MachFinance.png" alt="MachFinance" class="w-full h-64 object-cover transform group-hover:scale-110 transition-transform duration-500">
-                    <div class="absolute bottom-0 left-0 p-6 z-20 w-full">
-                        <div class="flex justify-between items-center mb-2">
-                            <h3 class="text-xl font-bold text-white group-hover:text-indigo-400 transition-colors">MachFinance – Trade with Intelligence</h3>
-                            <div class="flex gap-3">
-                                <i class="fab fa-github text-gray-400 hover:text-white"></i>
-                                <i class="fas fa-external-link-alt text-gray-400 hover:text-white"></i>
-                            </div>
+
+        <!-- Projects Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+
+            <!-- ===================================== -->
+            <!-- PROJECT 1: MACHFINANCE                  -->
+            <!-- ===================================== -->
+
+            <article class="group rounded-2xl overflow-hidden
+                            border border-white/10 bg-white/[0.03]
+                            hover:border-indigo-500/50 hover:-translate-y-2
+                            transition-all duration-300">
+
+                <div class="relative h-64 overflow-hidden">
+                    <img src="MachFinance.png"
+                         alt="MachFinance financial analytics platform"
+                         loading="lazy"
+                         class="w-full h-full object-cover
+                                group-hover:scale-105
+                                transition-transform duration-700">
+
+                    <div class="absolute inset-0 bg-gradient-to-t
+                                from-[#0b1120] to-transparent"></div>
+
+                    <span class="absolute top-4 left-4 px-3 py-1
+                                 rounded-full text-xs font-mono
+                                 bg-emerald-500/15 text-emerald-400
+                                 border border-emerald-500/20">
+                        <i class="fas fa-circle text-[7px] mr-2"></i>
+                        Live Project
+                    </span>
+                </div>
+
+                <div class="p-6">
+
+                    <p class="text-indigo-400 text-xs font-mono mb-2">
+                        FINANCIAL TECHNOLOGY
+                    </p>
+
+                    <div class="flex justify-between items-start mb-3">
+                        <div>
+                            <h3 class="text-2xl font-bold text-white
+                                       group-hover:text-indigo-400 transition-colors">
+                                MachFinance
+                            </h3>
+                            <p class="text-gray-400 text-sm mt-1">
+                                Trade with Intelligence
+                            </p>
                         </div>
-                        <p class="text-gray-400 text-sm mb-4 line-clamp-2">
-                        Full-stack financial analytics platform built with ReactJS and FastAPI for analyzing NIFTY 50 market data at minute and second granularity. Implements technical indicators like SMA, EMA, RSI, MACD, and Bollinger Bands with options pricing analysis using the Black-Scholes model.
-                        </p>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="px-2 py-1 text-xs rounded bg-white/10 text-indigo-300">ReactJS</span>
-                            <span class="px-2 py-1 text-xs rounded bg-white/10 text-indigo-300">FastAPI</span>
-                            <span class="px-2 py-1 text-xs rounded bg-white/10 text-indigo-300">MongoDB</span>
-                            <span class="px-2 py-1 text-xs rounded bg-white/10 text-indigo-300">Wamp Server</span>
-                            <span class="px-2 py-1 text-xs rounded bg-white/10 text-indigo-300">Finance Analytics</span>
-                        </div>
+                        <i class="fas fa-chart-line text-2xl text-indigo-400"></i>
+                    </div>
+
+                    <p class="text-gray-400 text-sm leading-7 mb-6">
+                        A full-stack financial analytics platform built
+                        to analyze NIFTY 50 market data and explore
+                        options trading strategies. Combines technical
+                        indicators, market analysis, and mathematical
+                        models to support data-driven financial insights.
+                    </p>
+
+                    <div class="mb-6">
+                        <h4 class="text-white font-semibold text-sm mb-3">
+                            Key Features
+                        </h4>
+
+                        <ul class="space-y-3 text-sm text-gray-400">
+                            <li class="flex gap-3">
+                                <i class="fas fa-check-circle text-indigo-400 mt-1"></i>
+                                <span>
+                                    <strong class="text-gray-200">Market Analytics:</strong>
+                                    NIFTY 50 analysis with SMA, EMA, RSI,
+                                    MACD, and Bollinger Bands.
+                                </span>
+                            </li>
+
+                            <li class="flex gap-3">
+                                <i class="fas fa-check-circle text-indigo-400 mt-1"></i>
+                                <span>
+                                    <strong class="text-gray-200">Options Pricing:</strong>
+                                    Black-Scholes model implementation
+                                    for call and put option analysis.
+                                </span>
+                            </li>
+
+                            <li class="flex gap-3">
+                                <i class="fas fa-check-circle text-indigo-400 mt-1"></i>
+                                <span>
+                                    <strong class="text-gray-200">Strategy Analysis:</strong>
+                                    Options strategy payoff calculations
+                                    and visualization.
+                                </span>
+                            </li>
+
+                            <li class="flex gap-3">
+                                <i class="fas fa-check-circle text-indigo-400 mt-1"></i>
+                                <span>
+                                    <strong class="text-gray-200">Backend APIs:</strong>
+                                    RESTful APIs developed using FastAPI
+                                    with database integration.
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="px-3 py-1.5 text-xs rounded-lg bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">React.js</span>
+                        <span class="px-3 py-1.5 text-xs rounded-lg bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">Python</span>
+                        <span class="px-3 py-1.5 text-xs rounded-lg bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">FastAPI</span>
+                        <span class="px-3 py-1.5 text-xs rounded-lg bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">MongoDB</span>
+                        <span class="px-3 py-1.5 text-xs rounded-lg bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">AWS</span>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-x-5 gap-y-3
+                                pt-5 border-t border-white/10">
+
+                        <a href="https://github.com/Krishanu2006/React-Js"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 text-sm
+                                  text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-github text-lg"></i>
+                            Frontend
+                        </a>
+
+                        <a href="https://github.com/Krishanu2006/FastAPI"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 text-sm
+                                  text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-github text-lg"></i>
+                            Backend
+                        </a>
+
+                        <a href="http://3.107.198.42:3000/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 text-sm
+                                  text-indigo-400 hover:text-indigo-300 ml-auto">
+                            Live Demo
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </a>
                     </div>
                 </div>
-            </div>
+            </article>
+
+
+            <!-- ===================================== -->
+            <!-- PROJECT 2: IEM-UEM ADMISSION SYSTEM     -->
+            <!-- ===================================== -->
+
+            <article class="group rounded-2xl overflow-hidden
+                            border border-white/10 bg-white/[0.03]
+                            hover:border-indigo-500/50 hover:-translate-y-2
+                            transition-all duration-300">
+
+                <div class="relative h-64 overflow-hidden
+                            bg-gradient-to-br from-blue-950 via-indigo-950 to-slate-900
+                            flex items-center justify-center">
+
+                    <div class="absolute inset-0 opacity-20
+                                bg-[radial-gradient(circle_at_center,_#818cf8,_transparent_65%)]">
+                    </div>
+
+                    <div class="relative text-center">
+                        <i class="fas fa-graduation-cap text-7xl
+                                  text-indigo-300/80 mb-4"></i>
+                        <p class="text-indigo-200 font-mono text-sm tracking-widest">
+                            ADMISSION MANAGEMENT
+                        </p>
+                    </div>
+
+                    <span class="absolute top-4 left-4 px-3 py-1
+                                 rounded-full text-xs font-mono
+                                 bg-emerald-500/15 text-emerald-400
+                                 border border-emerald-500/20">
+                        <i class="fas fa-circle text-[7px] mr-2"></i>
+                        Deployed
+                    </span>
+                </div>
+
+                <div class="p-6">
+
+                    <p class="text-indigo-400 text-xs font-mono mb-2">
+                        EDUCATION TECHNOLOGY
+                    </p>
+
+                    <div class="flex justify-between items-start mb-3">
+                        <div>
+                            <h3 class="text-2xl font-bold text-white
+                                       group-hover:text-indigo-400 transition-colors">
+                                IEM-UEM Admission System
+                            </h3>
+                            <p class="text-gray-400 text-sm mt-1">
+                                Online Admission Management Portal
+                            </p>
+                        </div>
+                        <i class="fas fa-university text-2xl text-indigo-400"></i>
+                    </div>
+
+                    <p class="text-gray-400 text-sm leading-7 mb-6">
+                        A full-stack admission management platform designed
+                        to streamline the student admission process through
+                        online applications, document management,
+                        payment integration, and administrative workflows.
+                    </p>
+
+                    <div class="mb-6">
+                        <h4 class="text-white font-semibold text-sm mb-3">
+                            Key Features
+                        </h4>
+
+                        <ul class="space-y-3 text-sm text-gray-400">
+                            <li class="flex gap-3">
+                                <i class="fas fa-check-circle text-indigo-400 mt-1"></i>
+                                <span>
+                                    <strong class="text-gray-200">Authentication:</strong>
+                                    JWT-based authentication with
+                                    separate student and admin roles.
+                                </span>
+                            </li>
+
+                            <li class="flex gap-3">
+                                <i class="fas fa-check-circle text-indigo-400 mt-1"></i>
+                                <span>
+                                    <strong class="text-gray-200">Application Management:</strong>
+                                    Online admission applications and
+                                    student information management.
+                                </span>
+                            </li>
+
+                            <li class="flex gap-3">
+                                <i class="fas fa-check-circle text-indigo-400 mt-1"></i>
+                                <span>
+                                    <strong class="text-gray-200">Document Management:</strong>
+                                    Document uploads and administrative
+                                    document verification workflows.
+                                </span>
+                            </li>
+
+                            <li class="flex gap-3">
+                                <i class="fas fa-check-circle text-indigo-400 mt-1"></i>
+                                <span>
+                                    <strong class="text-gray-200">Payment Integration:</strong>
+                                    Razorpay integration for admission
+                                    payment workflows.
+                                </span>
+                            </li>
+
+                            <li class="flex gap-3">
+                                <i class="fas fa-check-circle text-indigo-400 mt-1"></i>
+                                <span>
+                                    <strong class="text-gray-200">Database Architecture:</strong>
+                                    MySQL and MongoDB integration for
+                                    structured and document-based data.
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="px-3 py-1.5 text-xs rounded-lg bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">React 19</span>
+                        <span class="px-3 py-1.5 text-xs rounded-lg bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">Node.js</span>
+                        <span class="px-3 py-1.5 text-xs rounded-lg bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">Express.js</span>
+                        <span class="px-3 py-1.5 text-xs rounded-lg bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">MySQL</span>
+                        <span class="px-3 py-1.5 text-xs rounded-lg bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">MongoDB</span>
+                        <span class="px-3 py-1.5 text-xs rounded-lg bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">AWS</span>
+                    </div>
+
+                    <div class="flex items-center justify-between
+                                pt-5 border-t border-white/10">
+
+                        <a href="https://github.com/Krishanu2006"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 text-sm
+                                  text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-github text-lg"></i>
+                            GitHub Profile
+                        </a>
+
+                        <!-- Add actual admission portal URL when available -->
+                        <span class="text-xs text-gray-500 font-mono">
+                            Repository link to be added
+                        </span>
+                    </div>
+                </div>
+            </article>
+
+
+            <!-- ===================================== -->
+            <!-- PROJECT 3: RESUME ANALYZER             -->
+            <!-- ===================================== -->
+
+            <article class="group rounded-2xl overflow-hidden
+                            border border-white/10 bg-white/[0.03]
+                            hover:border-indigo-500/50 hover:-translate-y-2
+                            transition-all duration-300">
+
+                <div class="relative h-64 overflow-hidden
+                            bg-gradient-to-br from-violet-950 via-purple-950 to-slate-900
+                            flex items-center justify-center">
+
+                    <div class="absolute inset-0 opacity-20
+                                bg-[radial-gradient(circle_at_center,_#c084fc,_transparent_65%)]">
+                    </div>
+
+                    <div class="relative text-center">
+                        <i class="fas fa-file-alt text-7xl
+                                  text-purple-300/80 mb-4"></i>
+                        <p class="text-purple-200 font-mono text-sm tracking-widest">
+                            AI-POWERED RESUME ANALYSIS
+                        </p>
+                    </div>
+                </div>
+
+                <div class="p-6">
+
+                    <p class="text-indigo-400 text-xs font-mono mb-2">
+                        ARTIFICIAL INTELLIGENCE
+                    </p>
+
+                    <div class="flex justify-between items-start mb-3">
+                        <div>
+                            <h3 class="text-2xl font-bold text-white
+                                       group-hover:text-indigo-400 transition-colors">
+                                ResumeAnalyzer
+                            </h3>
+                            <p class="text-gray-400 text-sm mt-1">
+                                AI-Powered Resume Analysis & Interview Preparation
+                            </p>
+                        </div>
+                        <i class="fas fa-brain text-2xl text-purple-400"></i>
+                    </div>
+
+                    <p class="text-gray-400 text-sm leading-7 mb-6">
+                        An AI-powered application designed to help job
+                        seekers analyze their resumes, identify areas
+                        for improvement, and prepare for interviews
+                        through intelligent resume analysis.
+                    </p>
+
+                    <div class="mb-6">
+                        <h4 class="text-white font-semibold text-sm mb-3">
+                            Key Features
+                        </h4>
+
+                        <ul class="space-y-3 text-sm text-gray-400">
+                            <li class="flex gap-3">
+                                <i class="fas fa-check-circle text-indigo-400 mt-1"></i>
+                                <span>
+                                    <strong class="text-gray-200">Resume Analysis:</strong>
+                                    AI-assisted evaluation of resume
+                                    content and structure.
+                                </span>
+                            </li>
+
+                            <li class="flex gap-3">
+                                <i class="fas fa-check-circle text-indigo-400 mt-1"></i>
+                                <span>
+                                    <strong class="text-gray-200">Improvement Insights:</strong>
+                                    Identify potential gaps and
+                                    opportunities to improve a resume.
+                                </span>
+                            </li>
+
+                            <li class="flex gap-3">
+                                <i class="fas fa-check-circle text-indigo-400 mt-1"></i>
+                                <span>
+                                    <strong class="text-gray-200">Interview Preparation:</strong>
+                                    AI-assisted interview preparation
+                                    based on resume content.
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="px-3 py-1.5 text-xs rounded-lg bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">AI</span>
+                        <span class="px-3 py-1.5 text-xs rounded-lg bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">Resume Analysis</span>
+                        <span class="px-3 py-1.5 text-xs rounded-lg bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">Interview Preparation</span>
+                    </div>
+
+                    <div class="flex items-center justify-between
+                                pt-5 border-t border-white/10">
+
+                        <a href="https://github.com/Krishanu2006"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 text-sm
+                                  text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-github text-lg"></i>
+                            GitHub Profile
+                        </a>
+
+                        <span class="text-xs text-gray-500 font-mono">
+                            Project links to be added
+                        </span>
+                    </div>
+                </div>
+            </article>
+
+
+            <!-- ===================================== -->
+            <!-- PROJECT 4: CIVICSIGNAL                  -->
+            <!-- ===================================== -->
+
+            <article class="group rounded-2xl overflow-hidden
+                            border border-white/10 bg-white/[0.03]
+                            hover:border-indigo-500/50 hover:-translate-y-2
+                            transition-all duration-300">
+
+                <div class="relative h-64 overflow-hidden
+                            bg-gradient-to-br from-cyan-950 via-teal-950 to-slate-900
+                            flex items-center justify-center">
+
+                    <div class="absolute inset-0 opacity-20
+                                bg-[radial-gradient(circle_at_center,_#2dd4bf,_transparent_65%)]">
+                    </div>
+
+                    <div class="relative text-center">
+                        <i class="fas fa-city text-7xl
+                                  text-teal-300/80 mb-4"></i>
+                        <p class="text-teal-200 font-mono text-sm tracking-widest">
+                            SMART CIVIC INTELLIGENCE
+                        </p>
+                    </div>
+                </div>
+
+                <div class="p-6">
+
+                    <p class="text-indigo-400 text-xs font-mono mb-2">
+                        CIVIC TECHNOLOGY
+                    </p>
+
+                    <div class="flex justify-between items-start mb-3">
+                        <div>
+                            <h3 class="text-2xl font-bold text-white
+                                       group-hover:text-indigo-400 transition-colors">
+                                CivicSignal
+                            </h3>
+                            <p class="text-gray-400 text-sm mt-1">
+                                Multilingual Civic Intelligence Platform
+                            </p>
+                        </div>
+                        <i class="fas fa-globe-asia text-2xl text-teal-400"></i>
+                    </div>
+
+                    <p class="text-gray-400 text-sm leading-7 mb-6">
+                        A multilingual civic intelligence platform designed
+                        to make civic information more accessible and
+                        support the discovery and understanding of
+                        community issues through a full-stack web application.
+                    </p>
+
+                    <div class="mb-6">
+                        <h4 class="text-white font-semibold text-sm mb-3">
+                            Key Features
+                        </h4>
+
+                        <ul class="space-y-3 text-sm text-gray-400">
+                            <li class="flex gap-3">
+                                <i class="fas fa-check-circle text-indigo-400 mt-1"></i>
+                                <span>
+                                    <strong class="text-gray-200">Multilingual Support:</strong>
+                                    Designed to make civic information
+                                    accessible across language barriers.
+                                </span>
+                            </li>
+
+                            <li class="flex gap-3">
+                                <i class="fas fa-check-circle text-indigo-400 mt-1"></i>
+                                <span>
+                                    <strong class="text-gray-200">Civic Intelligence:</strong>
+                                    Organizes civic information to help
+                                    users understand community issues.
+                                </span>
+                            </li>
+
+                            <li class="flex gap-3">
+                                <i class="fas fa-check-circle text-indigo-400 mt-1"></i>
+                                <span>
+                                    <strong class="text-gray-200">Full-Stack Architecture:</strong>
+                                    React frontend with Node.js backend
+                                    and MongoDB integration.
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="px-3 py-1.5 text-xs rounded-lg bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">React.js</span>
+                        <span class="px-3 py-1.5 text-xs rounded-lg bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">Node.js</span>
+                        <span class="px-3 py-1.5 text-xs rounded-lg bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">MongoDB</span>
+                        <span class="px-3 py-1.5 text-xs rounded-lg bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">JavaScript</span>
+                    </div>
+
+                    <div class="flex items-center justify-between
+                                pt-5 border-t border-white/10">
+
+                        <a href="https://github.com/Krishanu2006"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 text-sm
+                                  text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-github text-lg"></i>
+                            GitHub Profile
+                        </a>
+
+                        <span class="text-xs text-gray-500 font-mono">
+                            Project links to be added
+                        </span>
+                    </div>
+                </div>
+            </article>
+
         </div>
-    </section>
+
+
+        <!-- Explore More Projects -->
+        <div class="mt-12 text-center">
+            <a href="https://github.com/Krishanu2006"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-6 py-3
+                      rounded-lg border border-indigo-500/40
+                      text-indigo-400 hover:bg-indigo-500/10
+                      transition-all text-sm font-medium">
+
+                Explore More Projects
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+
+    </div>
+</section>
 
     <!-- Achievements Section -->
     <section id="achievements" class="py-24 bg-darker/50">
